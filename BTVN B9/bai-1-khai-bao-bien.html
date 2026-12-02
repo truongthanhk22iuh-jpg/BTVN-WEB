@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Bài 1 – Khai báo biến</title>
+</head>
+<body>
+<h1>Bài 1 – Khai báo biến</h1>
+<p>Mở Console (F12 → Console). Sửa code → lưu file (Ctrl + S) → F5.</p>
+<script>
+/*
+  ĐỀ (slide 11)
+  Khai báo 4 biến:
+    - Tên của bạn
+    - Tuổi
+    - Số điện thoại
+    - Đã tốt nghiệp chưa
+  Yêu cầu:
+    1. In giá trị của từng biến.
+    2. In kiểu dữ liệu của từng biến bằng typeof.
+  Kết quả mong đợi: Console có 8 dòng (4 giá trị, 4 kiểu), không có dòng đỏ.
+  Câu hỏi: số điện thoại nên là kiểu gì để KHÔNG mất số 0 ở đầu?
+  -> Trả lời: kiểu chuỗi (string). Nếu để kiểu số, số 0 ở đầu sẽ bị bỏ mất
+     (ví dụ 0901234567 thành 901234567), còn để trong dấu ngoặc kép thì giữ nguyên.
+     (Nhớ đổi tên / tuổi / số điện thoại mẫu dưới đây thành thông tin của bạn.)
+*/
+
+// ===== Viết code của bạn ở dưới =====
+
+const ten = "Trường";
+const tuoi = 22;
+const soDienThoai = "0901234567";
+const daTotNghiep = false;
+
+console.log(ten);
+console.log(tuoi);
+console.log(soDienThoai);
+console.log(daTotNghiep);
+
+console.log(typeof ten);
+console.log(typeof tuoi);
+console.log(typeof soDienThoai);
+console.log(typeof daTotNghiep);
+</script>
+</body>
+</html>

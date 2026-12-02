@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Bài tổng hợp – if, for, while</title>
+</head>
+<body>
+<h1>Bài tổng hợp – if, for, while</h1>
+<p>Mở Console (F12 → Console). Sửa code → lưu file (Ctrl + S) → F5.</p>
+<script>
+/*
+  BTVN Buổi 9 – Phần C2 · Bài tổng hợp
+  Với score = 7, age = 19: Console có đúng 16 dòng
+  (1 dòng tuổi + 1 dòng xếp loại + 7 số tăng + 7 số giảm).
+*/
+
+// ===== Viết code của bạn ở dưới =====
+
+const score = 7;
+const age = 19;
+
+// B1: Kiểm tra tuổi (đủ tuổi là từ 18)
+if (age >= 18) {
+  console.log("Đủ tuổi đăng ký");
+} else {
+  console.log("Chưa đủ tuổi");
+}
+
+// B2: Xếp loại điểm: từ 8 Giỏi · từ 6 Khá · còn lại Trung bình
+if (score >= 8) {
+  console.log("Giỏi");
+} else if (score >= 6) {
+  console.log("Khá");
+} else {
+  console.log("Trung bình");
+}
+
+// B3: Dùng for in từ 1 đến score
+for (let i = 1; i <= score; i++) {
+  console.log(i);
+}
+
+// B4: Dùng while in ngược từ score về 1
+let j = score;
+while (j >= 1) {
+  console.log(j);
+  j--;
+}
+</script>
+</body>
+</html>

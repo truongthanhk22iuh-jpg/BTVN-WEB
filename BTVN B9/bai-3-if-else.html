@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Bài 3 – if / else</title>
+</head>
+<body>
+<h1>Bài 3 – if / else</h1>
+<p>Mở Console (F12 → Console). Sửa code → lưu file (Ctrl + S) → F5.</p>
+<script>
+/*
+  BTVN Buổi 9 – Phần C1 · Bài 3.2 – Xếp loại học lực
+  Từ 9 → Xuất sắc · từ 8 → Giỏi · từ 6 → Khá · còn lại → Trung bình.
+  Mỗi lần chạy chỉ in đúng MỘT dòng.
+
+  Kết quả đã thử với 4 giá trị biên (đổi số ở dòng const point rồi F5):
+    point = 5 → Trung bình
+    point = 6 → Khá
+    point = 8 → Giỏi
+    point = 9 → Xuất sắc
+*/
+
+// ===== Viết code của bạn ở dưới =====
+
+const point = 9;
+
+if (point >= 9) {
+  console.log("Xuất sắc");
+} else if (point >= 8) {
+  console.log("Giỏi");
+} else if (point >= 6) {
+  console.log("Khá");
+} else {
+  console.log("Trung bình");
+}
+</script>
+</body>
+</html>
